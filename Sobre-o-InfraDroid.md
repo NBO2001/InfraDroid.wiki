@@ -23,6 +23,9 @@ Integrar um emissor IR baseado em ESP32 ao AOSP para controle de dispositivos em
 
 O projeto é composto por quatro camadas principais:
 
+<img width="1012" height="auto" alt="image" src="https://github.com/user-attachments/assets/845b183d-e14c-4654-88c1-0c8365925106" />
+
+
 ```
 ┌─────────────────┐
 │   Aplicativo    │  Android App (Interface de usuário)
