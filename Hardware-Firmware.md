@@ -17,6 +17,9 @@ O hardware do infraDroid é baseado em um microcontrolador **ESP32-WROOM-32D** q
 
 ## 🔌 Evolução do Hardware
 
+<img width="1286" height="auto" alt="image" src="https://github.com/user-attachments/assets/e6feaf8c-8f75-4ac6-a2a3-3666e4fc76e1" />
+
+
 ### Versão 1.0
 A primeira versão utilizava conexão direta do LED IR ao pino GPIO do ESP32, resultando em:
 - **Problemas:**
