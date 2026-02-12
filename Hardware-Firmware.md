@@ -50,6 +50,9 @@ O circuito foi desenvolvido no KiCAD e possui três módulos principais:
 
 ## 💾 Firmware
 
+<img width="1111" height="auto" alt="image" src="https://github.com/user-attachments/assets/5b9fb97b-87d9-4560-9a16-63ca533039c0" />
+
+
 O firmware foi desenvolvido utilizando Arduino IDE com suporte para ESP32 e biblioteca IRremote.
 
 ### Bibliotecas Utilizadas
