@@ -39,6 +39,9 @@ O projeto é composto por quatro camadas principais:
 
 **Equipe 5 - DevTitans:**
 
+<img width="1180" height="428" alt="image" src="https://github.com/user-attachments/assets/95c9c2e9-05d6-4d6b-8d55-3ca7872832fb" />
+
+
 - **Roger Mateus França da Silva** - Engenheiro de HAL
 - **Maicon Dequicy de Souza Costa** - Engenheiro de Aplicação e Integração
 - **Davi Gabriel Ribeiro Castro** - Engenheiro de Framework e Pesquisa
