@@ -45,46 +45,8 @@ Implementação melhorada com transistor BC548:
 
 O circuito foi desenvolvido no KiCAD e possui três módulos principais:
 
-### Módulo Emissor (EMITTER)
+<img width="901" height="auto" alt="image" src="https://github.com/user-attachments/assets/0eaa9f5d-51c9-4cd5-a7e7-de277afa654d" />
 
-```
-+5V ────┬──── R1 (220Ω) ──── D1 (IR333C-H2) ──┐
-        │                                      │
-        │                                    ┌─┴─┐
-        │                              IO14 ─┤ C │── BC548 (Q1)
-        │                                    ├─┬─┤
-        │                                    │ E │
-        └──── R2 (10kΩ) ───────────────────┬┘ └┘
-                                           │
-                                          GND
-```
-
-**Conexões:**
-- **IO14 (ESP32)** → Base do transistor BC548 (via R2)
-- **Coletor (BC548)** → Cátodo do LED IR (D1)
-- **Emissor (BC548)** → GND
-- **Ânodo (LED IR)** → +5V (via R1)
-
-### Módulo Receptor (RECEIVER)
-
-```
-+3.3V ──── TSOP1738 ──── IO4 (ESP32)
-             │
-            GND
-```
-
-**Conexões:**
-- **Vcc (TSOP1738)** → +3.3V
-- **OUT (TSOP1738)** → IO4 (ESP32)
-- **GND (TSOP1738)** → GND
-
-### Pinagem Completa
-
-| Componente | Pino ESP32 | Função |
-|------------|------------|--------|
-| LED IR (via transistor) | IO14 | Transmissão IR |
-| Receptor IR | IO4 | Recepção IR |
-| Base Transistor | IO14 | Controle PWM |
 
 ## 💾 Firmware
 
