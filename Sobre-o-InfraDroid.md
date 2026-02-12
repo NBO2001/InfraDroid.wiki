@@ -1,3 +1,7 @@
+
+<img width="auto" height="300" alt="image" src="https://github.com/user-attachments/assets/7e17c33f-e958-486f-a2f0-b8ecabaad59d" />
+
+
 ## Bem-vindo ao infraDroid
 
 O **infraDroid** é um projeto desenvolvido pela equipe DevTitans em parceria com UFAM, ICOMP e Motorola, que visa integrar controle infravermelho ao Android Open Source Project (AOSP).
