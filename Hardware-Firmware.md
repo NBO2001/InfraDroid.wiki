@@ -1,4 +1,4 @@
- Hardware e Firmware
+# Hardware e Firmware
 
 Esta página documenta o desenvolvimento do hardware e firmware do projeto infraDroid, incluindo o circuito eletrônico, esquemático e o código embarcado no ESP32.
 
