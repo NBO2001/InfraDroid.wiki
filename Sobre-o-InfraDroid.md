@@ -1,6 +1,4 @@
-
-<img width="auto" height="300" alt="image" src="https://github.com/user-attachments/assets/7e17c33f-e958-486f-a2f0-b8ecabaad59d" />
-
+<img width="auto" height="300" alt="image" src="https://github.com/user-attachments/assets/d0ab7f8b-28af-40a1-9eb5-d445c337b847" />
 
 ## Bem-vindo ao infraDroid
 
